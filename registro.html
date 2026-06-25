@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Registro</title>
+
+<link rel="stylesheet"
+href="registro.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<div class="registro-container">
+
+    <!-- LADO IZQUIERDO -->
+
+    <div class="lado-info">
+
+        <h1>
+            Bienvenido a
+            <span>CÓDIGO ACTIVO</span>
+        </h1>
+
+        <p>
+            Aprende con cursos modernos,
+            actividades dinámicas y
+            experiencias educativas.
+        </p>
+
+        <img
+        src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+
+    </div>
+
+    <!-- LADO DERECHO -->
+
+    <div class="lado-form">
+
+        <h2>Crear Cuenta</h2>
+
+        <form id="formRegistro">
+
+            <!-- NOMBRE -->
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-user"></i>
+
+                <input
+                type="text"
+                id="nombre"
+                placeholder="Nombre completo"
+                required>
+
+            </div>
+
+            <!-- CORREO -->
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <input
+                type="email"
+                id="correo"
+                placeholder="Correo electrónico"
+                required>
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                type="password"
+                id="password"
+                placeholder="Contraseña"
+                required>
+
+            </div>
+
+            <!-- CONFIRMAR -->
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                type="password"
+                id="confirmar"
+                placeholder="Confirmar contraseña"
+                required>
+
+            </div>
+
+            <!-- BOTON -->
+
+            <button type="submit">
+
+                Enviar
+
+            </button>
+
+        </form>
+
+        <!-- LOGIN -->
+
+        <div class="login-texto">
+
+            ¿Ya tienes cuenta?
+
+            <a href="login.html">
+                Iniciar sesión
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="registro.js"></script>
+
+</body>
+</html>
